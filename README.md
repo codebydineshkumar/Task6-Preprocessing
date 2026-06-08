@@ -111,7 +111,7 @@ Task6-Data-Preprocessing/
 ├── bigml-80.csv
 ├── cleaned_dataset.csv
 ├── README.md
-└── screenshots/
+
 
 ---
 
